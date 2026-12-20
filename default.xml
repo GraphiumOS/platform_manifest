@@ -1102,6 +1102,7 @@
   <project path="packages/apps/Gmusicplayer" name="platform_packages_apps_Gmusicplayer" remote="graphiumos"/>
   <project path="packages/apps/Gnotes" name="platform_packages_apps_Gnotes" remote="graphiumos"/>
   <project path="packages/apps/Grecorder" name="platform_packages_apps_Grecorder" remote="graphiumos"/>
+  <project path="packages/apps/Gtasks" name="platform_packages_apps_Gtasks" remote="graphiumos"/>
   <project path="packages/apps/Gterminal" name="platform_packages_apps_Gterminal" remote="graphiumos"/>
   <project path="packages/apps/Gwidgets" name="platform_packages_apps_Gwidgets" remote="graphiumos"/>
   <project path="packages/apps/MediaPlayer" name="platform_packages_apps_MediaPlayer" remote="graphiumos"/>
